@@ -1,7 +1,3 @@
-# week01-01 Prototyping & storytelling
-
----
-
 In this lecture, I would like to facilitate a discussion why we care about prototyping. To start, we will review the viewpoints and the definitions around prototype/ prototyping. Then, I want to hear from your thoughts on prototyping and what you want to prototype. 
 
 ---
