@@ -14,5 +14,7 @@ Agenda:
 ---
 
 [The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
+
 [Prototype in design, materializing features by Alex Wilkie](https://limn.it/articles/prototypes-in-design-materializing-futures/)
+
 [The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
