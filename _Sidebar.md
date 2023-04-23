@@ -2,17 +2,17 @@
 
 ---
 
-In this lecture, I would like to facilitate a discussion why we care about prototyping. To start, we will review the viewpoints and the definitions around prototype/ prototyping. Then, I want to hear from your thoughts on prototyping and what you want to prototype. 
+This 6-week online course covers UX prototyping as interactive storytelling in a research-through-design framework. Specifically, students will learn how to develop ideas into tangible, testable, interactive mockups to provide a realistic simulation of current and emerging technology including location-based information, Artificial Intelligence, Augmented Reality, and Interactive Video through a conversational agent, visual overlay, and web animation. We will deep dive into each technology with hands-on experience to understand its history as well as the vision for the future for human well-being.
 
 ---
 
-Agenda:
-1. Prototyping as a method
-2. Readings & discussion
-3. Simple (graphic) prototyping tools
 
----
 
-[The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
-[Prototype in design, materializing features by Alex Wilkie](https://limn.it/articles/prototypes-in-design-materializing-futures/)
-[The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
+Week | Topics 
+-- | -- 
+1 | Prototyping & Storytelling + Artificial Intelligence 
+2 | Augmented Reality 
+3 | Interactive Video 
+4 | Design Thinking 
+5 | Project Management 
+6 | Project Presentation
