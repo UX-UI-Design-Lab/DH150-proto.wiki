@@ -12,6 +12,11 @@ Readings/watching:
 
 ---
 
+Individual research & presentation (5 students, team-5 & 6) on the selected topic
+
+---
+
+
 activities
 - storyboarding
 - time-line based medium, video editing
