@@ -18,6 +18,10 @@ readings:
 
 ---
 
+Individual research & presentation (5 students, team-2) on the selected topic
+
+---
+
 activities & assignment
 - rule based chatbot 
 - keyboard input, origami | protopie
