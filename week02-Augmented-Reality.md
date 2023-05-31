@@ -16,7 +16,7 @@ Readings
 
 ---
 
-Individual research & presentation (5 students, team-3) on the selected topic
+Individual research & presentation (5 students, team-3 & 4) on the selected topic
 
 ---
 
