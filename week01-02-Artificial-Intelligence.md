@@ -1,6 +1,5 @@
 # How can we prototype something unknown yet?
 
----
 
 Agenda:
 1. Learning from the Stories about the future 
@@ -17,12 +16,12 @@ Hey Cyba (selected chapters)
 Basics of interpersonal communication
 Hamlet on the Holodeck: The Future of Narrative in Cyberspace 
 
---
+---
 
 activities & assignment
 - rule based chatbot 
 - keyboard input
 - A01: Conversation design
 
---
+---
 
