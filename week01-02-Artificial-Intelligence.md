@@ -12,9 +12,9 @@ Agenda:
 
 readings:
 
-Hey Cyba (selected chapters)
-Basics of interpersonal communication
-Hamlet on the Holodeck: The Future of Narrative in Cyberspace 
+- Hey Cyba (selected chapters)
+- Basics of interpersonal communication
+- Hamlet on the Holodeck: The Future of Narrative in Cyberspace 
 
 ---
 
