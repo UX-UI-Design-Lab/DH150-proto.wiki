@@ -16,6 +16,11 @@ Readings
 
 ---
 
+Individual research & presentation (5 students, team-3) on the selected topic
+
+---
+
+
 activities:
 - simple XR demo, Aero | Spark
 - Location based trigger
