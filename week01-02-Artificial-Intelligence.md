@@ -20,7 +20,7 @@ readings:
 
 activities & assignment
 - rule based chatbot 
-- keyboard input
+- keyboard input, origami | protopie
 - A01: Conversation design
 
 ---
