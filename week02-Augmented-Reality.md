@@ -11,18 +11,14 @@ Agenda:
 Readings
 
 - Introduction and background, the VR Book (chapter-1)
-
 - Visual Thinking for Design
-
 - Usability in XR
 
 ---
 
 activities:
 - simple XR demo, Aero | Spark
-
 - Location based trigger
-
 - A2: Visual annotation
 
 
