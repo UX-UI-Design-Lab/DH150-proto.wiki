@@ -15,11 +15,28 @@ Agenda (110min):
 I will review the syllabus about a basic policy and structure of the course // gradings  - to help you succeed this course. 
 We will form a group of three and introduce each other in the break room. 
 
-As warming up, we will try to make a simple gif 
+As warming up, we will 1) setup a portfolio page and 2) add a simple gif 
+
+[portfolio] 
+
+- we will use notion for main documentation -- https://www.notion.so/ - if you don't any any account, please make one.
+- (choose academic option if available)
+- add a template > design portfolio
+- edit properly to make it as your space
+
+[about animated gif]
+
 - show the brightest side of yourself and/or your life, such as how you look with a big smile or what makes you happy 
 - use at least three pictures (or one video) 
 - feel free to use this - https://www.canva.com/create/gif-maker/
-- after watching, we should be able to know at least one thing about you. 
+- after watching, we should be able to know at least one thing about you
+- download the animated gif or get the link
+
+[share]
+- upload the animated gif to your portfolio page
+- share > copy the link and submit in Bruinlearn discussion week01-01 (2-points)
+
+
 
 1. Prototyping, storytelling, future (20min)
 
@@ -68,19 +85,18 @@ theme > basic components/ shapes > interaction
 
 (for each part, there are several rounds of evaluation)
 
-4. Conversation design (20min)
+4. Conversation design - storytelling (30min)
 
-Suppose that you need to prototype an Amazon Alexa app. How would you like to start? Let's try!
-
-It is very like a mental simulation how you will talk with someone in the social gathering (= a party). But you want to make conversation directing toward a certain goal. 
-
-1. Design a conversation 
-2. decide the goal of the conversation. what 
-
+- Write a conversation script (use google doc, or https://www.studiobinder.com/scriptwriting-software/ if you want a industry format)
+- If time permits, I will pair you up to have some testing time. 
+- Discuss the fun vs. challenging part of conversation design - insight toward how to prototype communicable artificial intelligence 
+- Draft the first assignment page
 
 ---
 
 Readings:
+
+1) About prototype
 
 [The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
 
@@ -89,7 +105,18 @@ Readings:
 [The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
 
 
----
+2) About Artificial intelligence, machine learning, and conversational agent
 
-Participation activities (tentative):
-- Discussion: challenges in conversation design
+_Hurwitz & Kirsch (2016) Understanding machine learning
+
+_Kaplan (2016) Artificial intelligence Ch4
+
+_Schank (1987) What is AI, anyway
+
+_Sokolowski (1988) Natural and artificial intelligence
+
+_Turing (1950) Computing machinery & intelligence
+
+_Young((2021). Hey Cyba Ch1-2. https://www.heycyba.com/my-inner-workings/
+
+
