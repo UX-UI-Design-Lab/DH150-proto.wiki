@@ -7,6 +7,7 @@ Agenda (110min):
 1. Prototyping as a method for storytelling
 2. Readings & discussion
 3. Simple (graphic) prototyping tools
+4. Conversation Design
 
 ---
 
@@ -110,16 +111,16 @@ Readings:
 
 2) About Artificial intelligence, machine learning, and conversational agent
 
-_Hurwitz & Kirsch (2016) Understanding machine learning
+_Hurwitz & Kirsch (2016) Understanding machine learning https://www.ibm.com/downloads/cas/GB8ZMQZ3
 
-_Kaplan (2016) Artificial intelligence Ch4
+_Kaplan (2016) Artificial intelligence Ch4 https://pi.cs.oswego.edu/~kbrenna2/Coursework/CSC416/ai.pdf
 
-_Schank (1987) What is AI, anyway
+_Schank (1987) What is AI, anyway https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/623
 
-_Sokolowski (1988) Natural and artificial intelligence
+_Sokolowski (1988) Natural and artificial intelligence https://www.jstor.org/stable/pdf/20025138.pdf
 
-_Turing (1950) Computing machinery & intelligence
+_Turing (1950) Computing machinery & intelligence https://www.cse.chalmers.se/~aikmitr/papers/Turing.pdf#page=442
 
 _Young((2021). Hey Cyba Ch1-2. https://www.heycyba.com/my-inner-workings/
 
-
+_Murray (1999) Hamlet on the Holodeck Ch3 https://archive.org/details/hamletonholodeck00murr
