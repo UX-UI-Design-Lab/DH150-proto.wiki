@@ -37,7 +37,6 @@ As warming up, we will 1) setup a portfolio page and 2) add a simple gif
 - share > copy the link and submit in Bruinlearn discussion week01-01 (2-points)
 
 
-
 1. Prototyping, storytelling, future (20min)
 
 By the end of this course, I want you to create a prototype of the future objects and tell us a nice story. We will learn about the characteristics of the emerging technologies and the meaning and value of them - and how to use those technologies to help people's life in the future. Because those technologies are still immature and far from usable in itself in many ways, we don't want to get involved with too much of the technical side but we want to touch it only for storytelling. How can our future be better with those technologies? Tell me a story - which means UX scenario in user experience (UX) and Show me how it can be used - which means demonstrating with a prototype.
@@ -50,21 +49,25 @@ This is how this course is structured: we will work on 1) prototyping skills, 2)
 I want to invite you to think about Prototyping - we will review some definitions and thoughts on prototype. 
 
 Prototyping is (what is it?):
-1)
-2)
-3)
+
+1). 
+2). 
+3). 
 
 The purposes of prototyping are (why, or what do we expect with prototyping?): 
-1)
-2)
-3)
+
+1). 
+2). 
+3). 
 
 Prototype is good for --- but not good for ===:
-1)
-2)
-3)
+
+1). 
+2). 
+3). 
 
 Any good examples of prototypes? (and why do you think the example is good?):
+
 1) [link] and reason
 2) [link] and reason
 3) [link] and reason
