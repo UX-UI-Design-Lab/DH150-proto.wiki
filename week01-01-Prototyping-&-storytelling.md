@@ -108,6 +108,8 @@ theme > basic components/ shapes > interaction
 
 [The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
 
+[Design prototyping methods: state of the art in strategies, techniques, and guidelines by Camburn et al., 2017](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines.pdf)
+
 
 2) About Artificial intelligence, machine learning, and conversational agent
 
