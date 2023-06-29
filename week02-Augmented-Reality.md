@@ -16,13 +16,9 @@ Readings
 
 ---
 
-Individual research & presentation (5 students, team-3 & 4) on the selected topic
-
----
-
 
 activities:
-- simple XR demo, Aero | Spark
+- simple XR demo, Aero | Spark | Protopie | Bezel
 - Location based trigger
 - A2: Visual annotation
 
