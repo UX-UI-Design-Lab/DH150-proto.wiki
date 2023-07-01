@@ -99,10 +99,6 @@ Named after the story of King Damocles who, with a sward hanging above his head 
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/90eec576-f0bb-42ed-8806-884ed868ca99)
 
 
-
-![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/60bb9e43-6646-449d-a96d-d190e992e958)
-
-
 wright-patterson air force base head mounted display (1967)
 
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/3f8dcd1c-fa0f-4984-9948-27fa7c58dc3e)
