@@ -50,12 +50,113 @@ Haunted Swing (1895): the swing oscillated and users felt motion, though the swi
 
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/fecb0d3d-1955-40ce-9694-aa642725ac6f)
 
-L'arrivee d'un train en gare de La Ciotat (1895)
+Film: L'arrivee d'un train en gare de La Ciotat (1895)
 
 https://youtu.be/-e1u7Fgoocc
 
 [![Watch the video](https://img.youtube.com/vi/-e1u7Fgoocc/default.jpg)](https://youtu.be/-e1u7Fgoocc)
 
+Edwin Link flight simulator (1928)
+
+[![Watch the video](https://img.youtube.com/vi/IjACFMsbjdM/default.jpg)](https://youtu.be/IjACFMsbjdM)
+
+A mechanical simulator that produced the motions and sensations of flying. Originally the military was not interested in so he sold them to amusement parts. but by 1935, the army air corps started using it as astronaut training systems).
+
+
+Pygmalion's spectacles
+
+Henry McCollum (1950) patented the first Stereoscopic Television Apparatus
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a0e3dbd8-bdec-4faf-86b1-ad8fabe8c397)
+
+
+
+Morton Heilig (1950) Head-mounted display
+
+https://patents.google.com/patent/US2955156A/en
+
+
+Morton Heilig's Sensorama
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/bfa233f7-747a-41bd-bfae-6018aa38b57f)
+
+from https://www.tomorrowsworldtoday.com/2022/03/28/evolution-of-virtual-reality/
+
+
+Philco Co. (1961). first working telepresence system
+
+https://codereality.net/ar-for-eu-book/chapter/introduction/historyar/
+
+IBM glove (1962)
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/af2faab7-5613-43ee-86b6-bea2dfad690f)
+
+
+Ivan Sutherland (1968), Sword of Damocles.
+
+Named after the story of King Damocles who, with a sward hanging above his head by a single hair of a horse's tail, was in constant peril. [p.22 VR book]
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/90eec576-f0bb-42ed-8806-884ed868ca99)
+
+
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/60bb9e43-6646-449d-a96d-d190e992e958)
+
+
+wright-patterson air force base head mounted display (1967)
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/3f8dcd1c-fa0f-4984-9948-27fa7c58dc3e)
+
+
+
+Atri VR research (Alan Kay)
+
+https://killscreen.com/versions/ataris-secret-vr-experiments-of-the-1980s/
+
+Rising of MIT media lab. Wearable computer + augmented reality
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/b7d31579-d839-482c-9ead-3e42940d49cb)
+
+
+
+Power Glove
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/f20146b5-55bd-41ed-ac9d-0e95a485c283)
+
+https://www.sciencefocus.com/future-technology/the-history-of-virtual-reality/
+
+
+NASA
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/135f86bb-3c4c-4614-ad53-963df4f5928d)
+
+https://ntrs.nasa.gov/citations/19980018292
+
+Video gaming, Wald https://www.sciencefocus.com/news/the-apple-vision-pro-has-finally-made-virtual-reality-worth-it/
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/fe84b0d3-d8d6-4163-bc59-badd98636b3f)
+
+
+
+https://www.cs.unc.edu/~azuma/ARpresence.pdf
+
+https://www.sciencefocus.com/future-technology/the-history-of-virtual-reality/
+
+Google Glass (2013, ended 2023)
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/7ad09ff2-e965-440a-b7fe-6a0769b5cca4)
+
+https://www.cnbc.com/2023/03/15/google-discontinues-google-glass-enterprise-end-to-early-ar-project.html
+
+
+Meta/ Oculus rift, the first prototype (2010)
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/aa13ef8e-9a3c-46c5-96b3-d7e4316ad0ea)
+
+
+Apple Vision Pro (2023)
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a8c628da-a248-48cc-99b7-b4c475e8b748)
+from https://www.sciencefocus.com/news/the-apple-vision-pro-has-finally-made-virtual-reality-worth-it/
 
 
 
