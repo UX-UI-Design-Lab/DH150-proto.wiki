@@ -166,6 +166,19 @@ The cone of experience. from Dale, E. (1969). Audiovisual methods in teaching.
 Lee, S. J., & Reeves, T. C. (2017). Edgar dale and the cone of experience. Foundations of Learning and Instructional Design Technology. https://pressbooks.pub/lidtfoundations/chapter/edgar-dale-and-the-cone-of-experience/
 
 
+---
+
+VR
+
+https://scontent-lax3-2.cdninstagram.com/o1/v/t16/f1/m82/C94868176FD3FBF4287E1C7598AA7FA4_video_dashinit.mp4
+https://www.meta.com/quest/gaming/
+
+AR
+
+https://business.adobe.com/au/resources/5-realworld-examples-of-augmented-reality-innovation.html
+
+XR
+
 
 
 
@@ -173,8 +186,19 @@ Lee, S. J., & Reeves, T. C. (2017). Edgar dale and the cone of experience. Found
 
 ### 2. 3-dimensional experience
 
+3D modeling, interaction, animation demo
+
+bezel.it
+https://youtu.be/CrwVUb0_PT0
+
 
 ### 3. Visual Overlay and depth perception
+
+protopie camera
+https://www.protopie.io/blog/protopie-school-camera-interaction
+
+Aero
+https://youtu.be/jAfR_JY3P5g
 
 
 ### 4. Visual thinking for design and usability issues in XR
