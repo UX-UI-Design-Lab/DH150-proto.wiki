@@ -203,7 +203,6 @@ What are the difference Reality > Augmented Reality > Augmented Virtuality < Vir
 
 VR examples
 
-https://scontent-lax3-2.cdninstagram.com/o1/v/t16/f1/m82/C94868176FD3FBF4287E1C7598AA7FA4_video_dashinit.mp4
 https://www.meta.com/quest/gaming/
 
 AR examples
