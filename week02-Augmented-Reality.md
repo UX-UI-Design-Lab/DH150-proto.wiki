@@ -21,11 +21,11 @@ Reality: "The state of quality of being real Something that exists independently
 
 
 
-An artificial environment which is experience through sensory stimuli (as sights and sounds) provided by a computer and inwhich one's actions partially determine what happens in the environment
+An artificial environment which is experience through sensory stimuli (as sights and sounds) provided by a computer and in which one's actions partially determine what happens in the environment
 
 [Merriam-Webster, 2015]
 
-Ivan Sutherland (1965) "the ultimate display would ... be a room within which the computer can control the existence of matter. A chair displayed in such a room would be good enough to sit in. Handucuffs displayed in such a room would be confining, and a bullet displayed in such a room would be fatal." > matrix?
+Ivan Sutherland (1965) "the ultimate display would ... be a room within which the computer can control the existence of matter. A chair displayed in such a room would be good enough to sit in. Handcuffs displayed in such a room would be confining, and a bullet displayed in such a room would be fatal." > matrix?
 
 ---
 
@@ -58,20 +58,32 @@ https://youtu.be/-e1u7Fgoocc
 
 Edwin Link flight simulator (1928)
 
-[![Watch the video](https://img.youtube.com/vi/IjACFMsbjdM/default.jpg)](https://youtu.be/IjACFMsbjdM)
+[![Watch the video](https://img.youtube.com/vi/MEKkVg9NqGM/default.jpg)](https://youtu.be/MEKkVg9NqGM)
 
 A mechanical simulator that produced the motions and sensations of flying. Originally the military was not interested in so he sold them to amusement parts. but by 1935, the army air corps started using it as astronaut training systems).
 
 
+TV (1925) 
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/3676c2ba-fde6-4624-b49e-8d3a8fd7750d)
+
+https://www.vox.com/2015/3/25/8285977/mechanical-television
+
+
+
 Pygmalion's spectacles
 
-Henry McCollum (1950) patented the first Stereoscopic Television Apparatus
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a3b02806-e740-4eea-add3-5741b740bed0)
 
-![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a0e3dbd8-bdec-4faf-86b1-ad8fabe8c397)
+https://www.gutenberg.org/files/22893/22893-h/22893-h.htm
 
 
 
-Morton Heilig (1950) Head-mounted display
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/985a52f2-573b-4778-a3b8-faa25e8e48a0)
+
+
+Morton Heilig (1950) Head-mounted display - Stereoscopic Television Apparatus
 
 https://patents.google.com/patent/US2955156A/en
 
@@ -86,6 +98,12 @@ from https://www.tomorrowsworldtoday.com/2022/03/28/evolution-of-virtual-reality
 Philco Co. (1961). first working telepresence system
 
 https://codereality.net/ar-for-eu-book/chapter/introduction/historyar/
+
+
+ Heads up display [F/A-18 Hornet](https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet)
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a0e3dbd8-bdec-4faf-86b1-ad8fabe8c397)
+
 
 IBM glove (1962)
 
@@ -110,6 +128,10 @@ Atri VR research (Alan Kay)
 https://killscreen.com/versions/ataris-secret-vr-experiments-of-the-1980s/
 
 Rising of MIT media lab. Wearable computer + augmented reality
+architecture machine 
+
+![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/282590be-7443-4de7-a345-f1a4f02a924a)
+
 
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/b7d31579-d839-482c-9ead-3e42940d49cb)
 
@@ -128,15 +150,17 @@ NASA
 
 https://ntrs.nasa.gov/citations/19980018292
 
-Video gaming, Wald https://www.sciencefocus.com/news/the-apple-vision-pro-has-finally-made-virtual-reality-worth-it/
-
+Game, virtuality
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/fe84b0d3-d8d6-4163-bc59-badd98636b3f)
 
+various devices
+https://www.engadget.com/2017-10-05-ugly-headsets-vr-hmd-history.html
 
 
 https://www.cs.unc.edu/~azuma/ARpresence.pdf
 
 https://www.sciencefocus.com/future-technology/the-history-of-virtual-reality/
+
 
 Google Glass (2013, ended 2023)
 
@@ -154,37 +178,58 @@ Apple Vision Pro (2023)
 ![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/a8c628da-a248-48cc-99b7-b4c475e8b748)
 from https://www.sciencefocus.com/news/the-apple-vision-pro-has-finally-made-virtual-reality-worth-it/
 
-
-
----
-The cone of experience. from Dale, E. (1969). Audiovisual methods in teaching.
-
-![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/04b9e720-c715-4bc6-aa87-34a8a5551ced)
-![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/ec9e8c9e-09b5-4c91-a4d3-09b809e982db)
-![image](https://github.com/UX-UI-Design-Lab/DH150-proto/assets/55299182/388413c8-c5f9-488a-b85e-ad086b349821)
-
-Lee, S. J., & Reeves, T. C. (2017). Edgar dale and the cone of experience. Foundations of Learning and Instructional Design Technology. https://pressbooks.pub/lidtfoundations/chapter/edgar-dale-and-the-cone-of-experience/
-
-
 ---
 
-VR
+How does VR work?
+
+A reality system is the hardware and operating system that full sensory experiences are built upon. -- to effectively communicate the application content to  and from the user in an intuitive way as if the user is interacting with the real world. -- the intermediary (the reality system translates what users intend to experience and provides the sensory stimuli (visual, audial, tactile, ... ) as consistent with what the intended experience. Eventually, the intermediary is transparent and users forget about the interface and experience the artificial reality as if it is real. 
+
+The reality system is a computer -- with input and output. 
+1) it needs to show the output (stimuli) of the reality world that users can perceive - it needs a screen
+2) users will react and the system needs to track users behavior (where users look at, where the hands are located, if users change the pose - direction of up/down, left/right, forward/backward). Therefore, it needs many types of sensors.
+3) Then, the system need to process the tracking data to setup the world, such as dynamic geometry (apply new coordinates)
+4) and the system renders the computer generated information into user friendly format, such as visualization, auralization, and haptic. It is stored in a space and ready to push onto the output device
+5) output -- physical representation that users can perceive, such as refresh/display the pixels or set the audio on to play the sound waves through headphones. 
+
+Our main focus is on visualization - and we will focus on the factors that influence users' perception of the reality. 
+
+---
+
+What are the difference Reality > Augmented Reality > Augmented Virtuality < Virtual Reality?
+
+[diagram here]
+
+
+
+VR examples
 
 https://scontent-lax3-2.cdninstagram.com/o1/v/t16/f1/m82/C94868176FD3FBF4287E1C7598AA7FA4_video_dashinit.mp4
 https://www.meta.com/quest/gaming/
 
-AR
+AR examples
 
 https://business.adobe.com/au/resources/5-realworld-examples-of-augmented-reality-innovation.html
 
-XR
+
+Immersive experience (immersion, sensory modality): the objective degree to which a reality system and application projects stimuli onto the sensory receptors of users in a way that is extensive, matching, surrounding, vivid, interactive, and plot informing [Slater & Wilbur, 1997]
+
+Immersion can lead the mid but cannot control the mind.
+
+Presence: a sense of 'being there' - an internal psychological and physiological state of the user. 
+ 
+reality trade-offs
+- Uncanny Valley : people may feel it creepy if the object looks too similar to human being (Mori, 1970)
+- Fidelity continue: representational fidelity - ex. making world more photorealistic does not necessarily increase presence (Zimmons & Panter, 2003); interaction fidelity; experiential fidelity. 
+
+
+---
 
 
 
 
 
+### 2. Create 3-dimensional experience
 
-### 2. 3-dimensional experience
 
 3D modeling, interaction, animation demo
 
@@ -200,8 +245,29 @@ https://www.protopie.io/blog/protopie-school-camera-interaction
 Aero
 https://youtu.be/jAfR_JY3P5g
 
+---
+
+Depth perception cues
+
+---
+
+AR
+
+- markers
+- label & annotation, ...
+- visual overlay 
+
+
+
 
 ### 4. Visual thinking for design and usability issues in XR
+
+side effects
+
+usability issues + design guidelines
+
+
+
 
 ---
 
@@ -214,7 +280,7 @@ https://youtu.be/jAfR_JY3P5g
 ---
 ## activities:
 - simple XR demo, Aero | Spark | Protopie | Bezel
-- Location based trigger
+- Location based trigger (proximity)
 - A2: Visual annotation
 
 
